@@ -6,5 +6,5 @@ This Wiki is aimed at supporting the WHOIS Service specification, especially in 
 
 | WHOIS           | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
-| Service version | 4.0.2       | 4.0.2         |
-| Specification revision | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) |
+| Service version | 4.0.2       | 5.0.0 beta 2         |
+| Specification revision | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) | [4.0](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/4.0) |
