@@ -1,3 +1,9 @@
+---
+layout: forward
+target: https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes
+---
+
+
 # DK Hostmaster WHOIS Service Wiki
 
 This Wiki is aimed at supporting the WHOIS Service specification, especially in regard to client development and usage.
