@@ -1,7 +1,5 @@
----
 layout: forward
 target: https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes
----
 
 
 # DK Hostmaster WHOIS Service Wiki
