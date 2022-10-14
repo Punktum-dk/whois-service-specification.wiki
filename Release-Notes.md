@@ -4,7 +4,7 @@ These are the release notes for the DK Hostmaster WHOIS Service, they are added 
 
 ## Release 5.1.0 of the WHOIS service
 - Add display of registrar on registrar handled domains not yet activated [feature request #2096]
-- Remove display of registrant information on domains not yet activated
+- Remove display of registrant information on domains where registrant ID not yet confirmed
 
 # COMPLETED
 
