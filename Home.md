@@ -1,4 +1,4 @@
-# DK Hostmaster WHOIS Service Wiki
+# Punktum dk WHOIS Service Wiki
 
 ## Release Notes
 These are the release notes for the Punktum dk WHOIS Service. The service specification can be found here: https://github.com/Punktum-dk/whois-service-specification
